@@ -2,9 +2,9 @@
   {
     "objectID": "syllabus.html",
     "href": "syllabus.html",
-    "title": "High-Performance Computing for AI and Science",
+    "title": "High-Performance Computing",
     "section": "",
-    "text": "Course\nCSCI 6370 — Topics: High-Performance Computing for AI and Science\n\n\nShort title\nHPC for AI and Science\n\n\nTerm\nSpring 2027 · January 19 – May 13\n\n\nCredit hours\n3\n\n\nMeets\nTuesday, 6:30 – 9:00 PM (once weekly, 150 minutes) \n\n\nLocation\nTBA",
+    "text": "Course\nCSCI 6370 — Topics: High-Performance Computing\n\n\nShort title\nHPC\n\n\nTerm\nSpring 2027 · January 19 – May 13\n\n\nCredit hours\n3\n\n\nMeets\nTuesday, 6:30 – 9:00 PM (once weekly, 150 minutes) \n\n\nLocation\nTBA",
     "crumbs": [
       "Syllabus"
     ]
@@ -12,9 +12,9 @@
   {
     "objectID": "syllabus.html#course-information",
     "href": "syllabus.html#course-information",
-    "title": "High-Performance Computing for AI and Science",
+    "title": "High-Performance Computing",
     "section": "",
-    "text": "Course\nCSCI 6370 — Topics: High-Performance Computing for AI and Science\n\n\nShort title\nHPC for AI and Science\n\n\nTerm\nSpring 2027 · January 19 – May 13\n\n\nCredit hours\n3\n\n\nMeets\nTuesday, 6:30 – 9:00 PM (once weekly, 150 minutes) \n\n\nLocation\nTBA",
+    "text": "Course\nCSCI 6370 — Topics: High-Performance Computing\n\n\nShort title\nHPC\n\n\nTerm\nSpring 2027 · January 19 – May 13\n\n\nCredit hours\n3\n\n\nMeets\nTuesday, 6:30 – 9:00 PM (once weekly, 150 minutes) \n\n\nLocation\nTBA",
     "crumbs": [
       "Syllabus"
     ]
@@ -22,7 +22,7 @@
   {
     "objectID": "syllabus.html#instructor-information",
     "href": "syllabus.html#instructor-information",
-    "title": "High-Performance Computing for AI and Science",
+    "title": "High-Performance Computing",
     "section": "Instructor Information",
     "text": "Instructor Information\n\n\n\nInstructor\nDr. Pu Jiao\n\n\nEmail\npu.jiao@utrgv.edu\n\n\nOffice\nEIEAB 3.237\n\n\nOffice hours\nTBA",
     "crumbs": [
@@ -32,7 +32,7 @@
   {
     "objectID": "syllabus.html#description",
     "href": "syllabus.html#description",
-    "title": "High-Performance Computing for AI and Science",
+    "title": "High-Performance Computing",
     "section": "Description",
     "text": "Description\nPrinciples and practice of high-performance computing, with modern AI workloads as the unifying application. Topics include parallel architectures (multicore CPUs, GPUs, clusters), performance modeling, and parallel programming with OpenMP, MPI, and CUDA. Classic computational kernels, including dense matrix multiplication (GEMM), sparse linear solvers, and finite element methods, are the vehicles for learning optimization techniques. Students then apply those techniques to deep learning: attention kernels, mixed precision, distributed training, and efficient inference. Project-based.",
     "crumbs": [
@@ -42,7 +42,7 @@
   {
     "objectID": "syllabus.html#prerequisites",
     "href": "syllabus.html#prerequisites",
-    "title": "High-Performance Computing for AI and Science",
+    "title": "High-Performance Computing",
     "section": "Prerequisites",
     "text": "Prerequisites\nCSCI 3334 (Systems Programming) or equivalent, or graduate standing, or consent of instructor. Linear algebra recommended.\nC and C++ are the working languages of this course. You are expected to be comfortable with pointers, dynamic memory (malloc, calloc, free), and arrays in C. The C++ we need — std::vector, RAII, references, light templates — is taught along the way. HW0 in week 1 is a diagnostic: if it is hard, come see me that week.",
     "crumbs": [
@@ -52,7 +52,7 @@
   {
     "objectID": "syllabus.html#course-structure",
     "href": "syllabus.html#course-structure",
-    "title": "High-Performance Computing for AI and Science",
+    "title": "High-Performance Computing",
     "section": "Course Structure",
     "text": "Course Structure\nEach session is about 70 minutes of lecture, a 10-minute break, and about 60 minutes of hands-on lab on the cluster. Every session connects its HPC topic to an AI workload.\nPart 1 — Single node (weeks 1–8). Hardware and the roofline model, then parallel thinking, then the two easiest vehicles for parallelism (SIMD and OpenMP), then a single GPU with CUDA. GEMM and FEM close the part as case studies that use everything before them.\nPart 2 — Multi-node (weeks 9–15). Distributed memory with MPI, collectives, distributed FEM, then AI at scale: distributed training and inference.",
     "crumbs": [
@@ -62,7 +62,7 @@
   {
     "objectID": "syllabus.html#schedule",
     "href": "syllabus.html#schedule",
-    "title": "High-Performance Computing for AI and Science",
+    "title": "High-Performance Computing",
     "section": "Schedule",
     "text": "Schedule\n\n\n\n\n\n\n\n\n\n\nWeek\nDate\nTopic\nProjects\n\n\n\n\n1\nJan 19\nHPC landscape, C/C++ for performance, cluster onboarding\nHW0 out (C/C++ memory diagnostic)\n\n\n2\nJan 26\nHardware — CPU, memory hierarchy, roofline model\nHW0 due · Project 1 out\n\n\n3\nFeb 2\nParallel thinking — data vs. task parallelism, Amdahl/Gustafson, work/span, races\n\n\n\n4\nFeb 9\nSIMD and vectorization\n\n\n\n5\nFeb 16\nOpenMP and the shared-memory model\n\n\n\n6\nFeb 23\nGPU hardware and CUDA basics\nProject 1 due · Project 2 out\n\n\n7\nMar 2\nGEMM on the GPU — tiling, tensor cores, mixed precision\n\n\n\n8\nMar 9\nFEM — assembly, sparse storage, SpMV and iterative solvers\n\n\n\n—\nMar 16\nSpring break — no class\n\n\n\n9\nMar 23\nDistributed memory and MPI basics\nProject 2 due · Project 3 out\n\n\n10\nMar 30\nMPI collectives\nProject 3 proposal due\n\n\n11\nApr 6\nDistributed FEM — domain decomposition, halo exchange\n\n\n\n12\nApr 13\nDistributed training — data, tensor, and pipeline parallelism\nProject 3 checkpoint\n\n\n13\nApr 20\nInference at scale — batching, KV cache\n\n\n\n14\nApr 27\nPerformance engineering — profiling, scaling studies\n\n\n\n15\nMay 4\nProject work session\n\n\n\nFinals\nMay 7–13\nProject 3 presentations\nProject 3 code and report due\n\n\n\n\nDates follow the UTRGV academic calendar. The session-by-session schedule, with the AI connection for each week, is on the Schedule page.",
     "crumbs": [
@@ -72,7 +72,7 @@
   {
     "objectID": "syllabus.html#projects",
     "href": "syllabus.html#projects",
-    "title": "High-Performance Computing for AI and Science",
+    "title": "High-Performance Computing",
     "section": "Projects",
     "text": "Projects\nThis is a project-based course. There are no exams.\n\nHW0 — C/C++ memory diagnostic (individual)\nA short warm-up on pointers, dynamic memory, and timing code on the cluster. Graded pass/fail. Its purpose is to find gaps before the GPU weeks.\n\n\nProject 1 — CPU kernel optimization (individual · weeks 2–6)\nTake dense matrix multiplication (GEMM) from a naive triple loop to a fast multicore implementation: cache blocking, then SIMD vectorization, then OpenMP threading. Report a roofline analysis and a strong-scaling study, and compare against a vendor BLAS library.\n\n\nProject 2 — GPU kernels (individual · weeks 6–9)\nWrite a tiled GEMM kernel in CUDA and compare it with cuBLAS, including a mixed-precision accuracy study. Then choose one extension:\n\nAI track: a fused attention kernel, softmax(QKᵀ)V, compared with PyTorch.\nScience track: a sparse conjugate-gradient solver for an FEM system on the GPU.\n\n\n\nProject 3 — Distributed computing at scale (teams of 2 · weeks 9–finals)\nA team-proposed project in one of two tracks, run across multiple nodes:\n\nScience track: a distributed FEM/PDE solver with MPI domain decomposition.\nAI track: data-parallel training with a hand-written MPI allreduce, compared against PyTorch DistributedDataParallel.\n\nEvery Project 3 includes a scaling study. Milestones: proposal (week 10), checkpoint (week 12), presentation and final report (finals slot).",
     "crumbs": [
@@ -82,7 +82,7 @@
   {
     "objectID": "syllabus.html#grading",
     "href": "syllabus.html#grading",
-    "title": "High-Performance Computing for AI and Science",
+    "title": "High-Performance Computing",
     "section": "Grading",
     "text": "Grading\n\n\n\n\n\n\n\nComponent\nWeight\n\n\n\n\nHW0 — C/C++ diagnostic\n5%\n\n\nIn-class labs\n15%\n\n\nProject 1 — CPU kernel optimization\n20%\n\n\nProject 2 — GPU kernels\n25%\n\n\nProject 3 — proposal 5%, checkpoint 5%, presentation 10%, code and report 15%\n35%",
     "crumbs": [
@@ -92,7 +92,7 @@
   {
     "objectID": "schedule.html",
     "href": "schedule.html",
-    "title": "Schedule — High-Performance Computing for AI and Science, Spring 2027",
+    "title": "Schedule — High-Performance Computing, Spring 2027",
     "section": "",
     "text": "Meets Tuesday 6:30–9:00 PM (150 minutes). Generated from schedule.yml — edit that file, not this one.",
     "crumbs": [
@@ -102,7 +102,7 @@
   {
     "objectID": "schedule.html#part-1-single-node-cpu-shared-memory-one-gpu",
     "href": "schedule.html#part-1-single-node-cpu-shared-memory-one-gpu",
-    "title": "Schedule — High-Performance Computing for AI and Science, Spring 2027",
+    "title": "Schedule — High-Performance Computing, Spring 2027",
     "section": "Part 1 — Single node: CPU, shared memory, one GPU",
     "text": "Part 1 — Single node: CPU, shared memory, one GPU\n\n\n\n\n\n\n\n\n\n\n#\nDate\nSession\nAI connection\nProjects\n\n\n\n\n1\nTue Jan 19\nS1: HPC landscape, C/C++ for performance, cluster onboarding\nWhy AI needs HPC\nHW0 out (C/C++ memory diagnostic)\n\n\n2\nTue Jan 26\nS2: Hardware — CPU, memory hierarchy, roofline model\nCompute-bound vs. memory-bound AI workloads\nHW0 due · Project 1 out\n\n\n3\nTue Feb 2\nS3: Parallel thinking — data vs. task parallelism, Amdahl/Gustafson, work/span, races\nWhere the parallelism is in a neural network\n\n\n\n4\nTue Feb 9\nS4: SIMD and vectorization\nCPU inference, vector units in AI accelerators\n\n\n\n5\nTue Feb 16\nS5: OpenMP and the shared-memory model\nThreaded CPU inference\n\n\n\n6\nTue Feb 23\nS6: GPU hardware and CUDA basics\nWhy GPUs dominate AI; cudaMemcpy as the bridge to distributed memory\nProject 1 due · Project 2 out\n\n\n7\nTue Mar 2\nS7: GEMM on the GPU — tiling, tensor cores, mixed precision\nTransformers are mostly GEMM; attention and kernel fusion\n\n\n\n8\nTue Mar 9\nS8: FEM — assembly, sparse storage, SpMV and iterative solvers\nSparse attention, GNNs, ML surrogates for PDEs\n\n\n\n—\nTue Mar 16\nSpring break — no class",
     "crumbs": [
@@ -112,7 +112,7 @@
   {
     "objectID": "schedule.html#part-2-multi-node-distributed-memory-and-ai-at-scale",
     "href": "schedule.html#part-2-multi-node-distributed-memory-and-ai-at-scale",
-    "title": "Schedule — High-Performance Computing for AI and Science, Spring 2027",
+    "title": "Schedule — High-Performance Computing, Spring 2027",
     "section": "Part 2 — Multi-node: distributed memory and AI at scale",
     "text": "Part 2 — Multi-node: distributed memory and AI at scale\n\n\n\n\n\n\n\n\n\n\n#\nDate\nSession\nAI connection\nProjects\n\n\n\n\n9\nTue Mar 23\nS9: Distributed memory and MPI basics\nWhy one GPU is not enough\nProject 2 due · Project 3 out\n\n\n10\nTue Mar 30\nS10: MPI collectives\nAllreduce in data-parallel training\nProject 3 proposal due\n\n\n11\nTue Apr 6\nS11: Distributed FEM — domain decomposition, halo exchange\nDomain decomposition ↔︎ model/tensor parallelism\n\n\n\n12\nTue Apr 13\nS12: Distributed training — data, tensor, and pipeline parallelism\nHow large models are trained\nProject 3 checkpoint\n\n\n13\nTue Apr 20\nS13: Inference at scale — batching, KV cache\nInference is memory-bound — the roofline again\n\n\n\n14\nTue Apr 27\nS14: Performance engineering — profiling, scaling studies\nProfiling a training run end to end\n\n\n\n15\nTue May 4\nS15: Project work session\n\n\n\n\n—\nMay 7–13\nProject 3 presentations\n\nProject 3 code and report due",
     "crumbs": [
@@ -122,7 +122,7 @@
   {
     "objectID": "schedule.html#notes",
     "href": "schedule.html#notes",
-    "title": "Schedule — High-Performance Computing for AI and Science, Spring 2027",
+    "title": "Schedule — High-Performance Computing, Spring 2027",
     "section": "Notes",
     "text": "Notes\n\n15 meetings x 150 min = 37.5 contact hours, plus the finals slot.\nEach session: about 70 min lecture, 10 min break, about 60 min hands-on lab on the cluster.",
     "crumbs": [

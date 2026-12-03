@@ -1,4 +1,4 @@
-# CSCI 6370 — High-Performance Computing for AI and Science
+# CSCI 6370 — High-Performance Computing
 
 UTRGV · Spring 2027. Public course website (rendered syllabus and schedule).
 
