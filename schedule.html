@@ -152,15 +152,16 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><em>Meets Tuesday 6:30–9:00 PM (150 minutes). Generated from <code>schedule.yml</code> — edit that file, not this one.</em></p>
-<section id="part-1-single-node-cpu-shared-memory-one-gpu" class="level2">
-<h2 class="anchored" data-anchor-id="part-1-single-node-cpu-shared-memory-one-gpu">Part 1 — Single node: CPU, shared memory, one GPU</h2>
+<section id="part-1-single-node-cpu-and-one-gpu" class="level2">
+<h2 class="anchored" data-anchor-id="part-1-single-node-cpu-and-one-gpu">Part 1 — Single node: CPU and one GPU</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -168,70 +169,80 @@ ul.task-list li input[type="checkbox"] {
 <th>Date</th>
 <th>Session</th>
 <th>AI connection</th>
-<th>Projects</th>
+<th>Lab</th>
+<th>Milestones</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>1</td>
 <td>Tue Jan 19</td>
-<td>S1: HPC landscape, C/C++ for performance, cluster onboarding</td>
-<td>Why AI needs HPC</td>
+<td>S1: HPC landscape, roofline model, cluster onboarding, basic profiling (perf)</td>
+<td>Why AI is an HPC problem (compute vs.&nbsp;memory wall)</td>
+<td>Run and plot an empirical roofline on a cluster node</td>
 <td><strong>HW0 out (C/C++ memory diagnostic)</strong></td>
 </tr>
 <tr class="even">
 <td>2</td>
 <td>Tue Jan 26</td>
-<td>S2: Hardware — CPU, memory hierarchy, roofline model</td>
-<td>Compute-bound vs.&nbsp;memory-bound AI workloads</td>
+<td>S2: CPU memory hierarchy, cache blocking, tiled GEMM</td>
+<td>Dense linear algebra in transformers</td>
+<td>Optimize naive GEMM (loop order + blocking)</td>
 <td><strong>HW0 due · Project 1 out</strong></td>
 </tr>
 <tr class="odd">
 <td>3</td>
 <td>Tue Feb 2</td>
-<td>S3: Parallel thinking — data vs.&nbsp;task parallelism, Amdahl/Gustafson, work/span, races</td>
-<td>Where the parallelism is in a neural network</td>
+<td>S3: SIMD vectorization, OpenMP multithreading, false sharing</td>
+<td>CPU inference and data-loader bottlenecks</td>
+<td>Parallelize and vectorize GEMM with OpenMP</td>
 <td></td>
 </tr>
 <tr class="even">
 <td>4</td>
 <td>Tue Feb 9</td>
-<td>S4: SIMD and vectorization</td>
-<td>CPU inference, vector units in AI accelerators</td>
+<td>S4: GPU architecture, CUDA execution model, memory coalescing, nsys/ncu</td>
+<td>Why GPUs dominate AI workloads</td>
+<td>Matrix transpose and coalescing benchmark</td>
 <td></td>
 </tr>
 <tr class="odd">
 <td>5</td>
 <td>Tue Feb 16</td>
-<td>S5: OpenMP and the shared-memory model</td>
-<td>Threaded CPU inference</td>
-<td></td>
+<td>S5: Shared memory, bank conflicts, tiled GEMM in CUDA</td>
+<td>How cuBLAS / CUTLASS work under the hood</td>
+<td>Implement tiled CUDA GEMM; compare to cuBLAS</td>
+<td><strong>Project 1 due · Project 2 out</strong></td>
 </tr>
 <tr class="even">
 <td>6</td>
 <td>Tue Feb 23</td>
-<td>S6: GPU hardware and CUDA basics</td>
-<td>Why GPUs dominate AI; cudaMemcpy as the bridge to distributed memory</td>
-<td><strong>Project 1 due · Project 2 out</strong></td>
+<td>S6: Parallel reductions, warp primitives, kernel fusion</td>
+<td>Softmax, LayerNorm, and FlashAttention</td>
+<td>Fuse a memory-bound op (e.g., softmax or ReLU + bias)</td>
+<td></td>
 </tr>
 <tr class="odd">
 <td>7</td>
 <td>Tue Mar 2</td>
-<td>S7: GEMM on the GPU — tiling, tensor cores, mixed precision</td>
-<td>Transformers are mostly GEMM; attention and kernel fusion</td>
-<td></td>
+<td>S7: Floating point, mixed precision, Tensor Cores (WMMA/MMA)</td>
+<td>FP16/BF16/FP8 training and post-training quantization</td>
+<td>Mixed-precision GEMM and quantization error analysis</td>
+<td><strong>Project 3 out</strong></td>
 </tr>
 <tr class="even">
 <td>8</td>
 <td>Tue Mar 9</td>
-<td>S8: FEM — assembly, sparse storage, SpMV and iterative solvers</td>
-<td>Sparse attention, GNNs, ML surrogates for PDEs</td>
+<td>S8: <strong>Exam 1 (midterm) and Project 3 proposals</strong></td>
 <td></td>
+<td>1-page proposal + baseline benchmark</td>
+<td><strong>Exam 1 · Project 3 proposal due</strong></td>
 </tr>
 <tr class="odd">
 <td>—</td>
 <td>Tue Mar 16</td>
 <td><em>Spring break — no class</em></td>
+<td></td>
 <td></td>
 <td></td>
 </tr>
@@ -242,11 +253,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="part-2-multi-node-distributed-memory-and-ai-at-scale">Part 2 — Multi-node: distributed memory and AI at scale</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -254,57 +266,65 @@ ul.task-list li input[type="checkbox"] {
 <th>Date</th>
 <th>Session</th>
 <th>AI connection</th>
-<th>Projects</th>
+<th>Lab</th>
+<th>Milestones</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>9</td>
 <td>Tue Mar 23</td>
-<td>S9: Distributed memory and MPI basics</td>
-<td>Why one GPU is not enough</td>
-<td><strong>Project 2 due · Project 3 out</strong></td>
+<td>S9: Distributed memory, MPI basics, point-to-point, non-blocking communication</td>
+<td>Multi-node scaling fundamentals</td>
+<td>2D stencil / halo exchange (overlapped communication and computation)</td>
+<td><strong>Project 2 due</strong></td>
 </tr>
 <tr class="even">
 <td>10</td>
 <td>Tue Mar 30</td>
-<td>S10: MPI collectives</td>
-<td>Allreduce in data-parallel training</td>
-<td><strong>Project 3 proposal due</strong></td>
+<td>S10: MPI collectives, topologies, GPU-aware MPI / NCCL</td>
+<td>AllReduce and AllGather in distributed training</td>
+<td>Ring AllReduce implementation and bandwidth scaling</td>
+<td></td>
 </tr>
 <tr class="odd">
 <td>11</td>
 <td>Tue Apr 6</td>
-<td>S11: Distributed FEM — domain decomposition, halo exchange</td>
-<td>Domain decomposition ↔︎ model/tensor parallelism</td>
+<td>S11: Sparse matrices (CSR/ELL), SpMV, iterative solvers (CG)</td>
+<td>Sparse attention, mixture-of-experts (MoE), pruning</td>
+<td>CUDA/MPI SpMV or FEM/PDE sparse solve case study</td>
 <td></td>
 </tr>
 <tr class="even">
 <td>12</td>
 <td>Tue Apr 13</td>
-<td>S12: Distributed training — data, tensor, and pipeline parallelism</td>
-<td>How large models are trained</td>
+<td>S12: Distributed training I: data parallelism, ZeRO, FSDP</td>
+<td>Scaling memory and throughput across GPUs</td>
+<td>Communication-to-computation modeling for DP/FSDP</td>
 <td><strong>Project 3 checkpoint</strong></td>
 </tr>
 <tr class="odd">
 <td>13</td>
 <td>Tue Apr 20</td>
-<td>S13: Inference at scale — batching, KV cache</td>
-<td>Inference is memory-bound — the roofline again</td>
+<td>S13: Distributed training II: tensor and pipeline parallelism</td>
+<td>3D parallelism in frontier LLMs</td>
+<td>Analyze pipeline bubbles and TP communication overhead</td>
 <td></td>
 </tr>
 <tr class="even">
 <td>14</td>
 <td>Tue Apr 27</td>
-<td>S14: Performance engineering — profiling, scaling studies</td>
-<td>Profiling a training run end to end</td>
+<td>S14: LLM inference at scale: KV cache, continuous batching, PagedAttention</td>
+<td>Roofline model revisited (prefill vs.&nbsp;decode)</td>
+<td>Profile prefill vs.&nbsp;decode latency/throughput</td>
 <td></td>
 </tr>
 <tr class="odd">
 <td>15</td>
 <td>Tue May 4</td>
-<td>S15: <em>Project work session</em></td>
+<td>S15: <em>Project work session and instructor code/profiling clinics</em></td>
 <td></td>
+<td>Final scaling runs and profiling plots</td>
 <td></td>
 </tr>
 <tr class="even">
@@ -312,7 +332,8 @@ ul.task-list li input[type="checkbox"] {
 <td>May 7–13</td>
 <td><strong>Project 3 presentations</strong></td>
 <td></td>
-<td><strong>Project 3 code and report due</strong></td>
+<td>Live/recorded demo + roofline/scaling report</td>
+<td><strong>Project 3 presentations · code and report due</strong></td>
 </tr>
 </tbody>
 </table>
